@@ -269,3 +269,10 @@ body{
      margin-top: 50px;
   
   }
+
+
+  .all-btn:hover{
+    background-color: black;
+    color: red;
+    font-size: 25px;
+  }
